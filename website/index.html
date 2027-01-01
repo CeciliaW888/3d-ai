@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html data-course="3d-ai" lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>3D AI for the Web</title>
   <meta name="description" content="Build AI-powered 3D experiences for websites, web apps, and games — in 21 days">
-  <meta name="theme-color" content="#0d9488">
+  <meta name="theme-color" content="#dcd3f2">
 
   <!-- PWA -->
   <link rel="manifest" href="manifest.json">
@@ -18,7 +18,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
 
   <!-- Framework CSS -->
   <link rel="stylesheet" href="styles.css">
@@ -159,21 +159,24 @@
   </style>
 
   <script src="main.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="course-theme.css">
+  <script src="course-theme.js" defer></script>
 </head>
 <body>
 
 <nav class="tab-nav" aria-label="Course sections">
   <div class="tab-nav-inner">
-    <button class="tab-btn active" data-tab="modules"    id="tab-modules">📖 Learning Content</button>
-    <button class="tab-btn"        data-tab="diagrams"   id="tab-diagrams">🗺 Diagrams</button>
-    <button class="tab-btn"        data-tab="flashcards" id="tab-flashcards">🃏 Flashcards</button>
-    <button class="tab-btn"        data-tab="quiz"       id="tab-quiz">✅ Quiz</button>
-    <button class="tab-btn"        data-tab="resources"  id="tab-resources">🔗 Resources</button>
+    <button class="tab-btn active" data-tab="modules"    id="tab-modules">Learning Content</button>
+    <button class="tab-btn"        data-tab="diagrams"   id="tab-diagrams">Diagrams</button>
+    <button class="tab-btn"        data-tab="flashcards" id="tab-flashcards">Flashcards</button>
+    <button class="tab-btn"        data-tab="quiz"       id="tab-quiz">Quiz</button>
+    <button class="tab-btn"        data-tab="resources"  id="tab-resources">Resources</button>
   </div>
 </nav>
 
-<div class="hero">
-  <div class="hero-emoji">🧊</div>
+<div class="hero"><div class="hero-in"><div>
+  <a class="to-library" href="https://ceciliaw888.github.io/library/">Ceci’s library</a>
   <h1>3D AI for the Web</h1>
   <p class="hero-subtitle">Build AI-powered 3D experiences for websites, web apps &amp; games</p>
   <div class="hero-tags">
@@ -183,8 +186,10 @@
     <span class="hero-tag">Spline &amp; R3F</span>
     <span class="hero-tag">30 min/day</span>
   </div>
-  <button class="install-btn-hero" id="install-btn-hero">📲 Install App</button>
+  <button class="install-btn-hero" id="install-btn-hero">Install App</button>
 </div>
+<svg class="hero-art" viewBox="20 176 260 216" aria-hidden="true"><path d="M150 188L232 236L150 262z" fill="#fff"/><path d="M150 188L68 236L150 262z" fill="#b9a8e6"/><path d="M68 236L150 262L150 378L68 326z" fill="#7a64c4"/><path d="M232 236L150 262L150 378L232 326z" fill="#2b2367"/><path d="M150 262L232 326L150 378z" fill="#e2533a"/></svg>
+</div></div>
 
 <div class="progress-card">
   <div class="progress-ring-wrap">
@@ -234,7 +239,7 @@
     <h2 class="section-heading">Resources</h2>
 
     <div class="resource-group">
-      <h3>🧊 3D Rendering &amp; Three.js</h3>
+      <h3>3D Rendering &amp; Three.js</h3>
       <a class="resource-link" href="https://threejs.org/docs/" target="_blank" rel="noopener">
         <span class="resource-icon">📖</span>
         <div class="resource-text"><strong>Three.js Documentation</strong><span>Official API reference and interactive examples</span></div>
@@ -254,7 +259,7 @@
     </div>
 
     <div class="resource-group">
-      <h3>🤖 AI 3D Generation</h3>
+      <h3>AI 3D Generation</h3>
       <a class="resource-link" href="https://www.meshy.ai/" target="_blank" rel="noopener">
         <span class="resource-icon">✨</span>
         <div class="resource-text"><strong>Meshy.ai</strong><span>Text-to-3D and image-to-3D — best quality in 2025</span></div>
@@ -270,7 +275,7 @@
     </div>
 
     <div class="resource-group">
-      <h3>🎨 Design &amp; No-Code 3D</h3>
+      <h3>Design &amp; No-Code 3D</h3>
       <a class="resource-link" href="https://spline.design/" target="_blank" rel="noopener">
         <span class="resource-icon">🌀</span>
         <div class="resource-text"><strong>Spline</strong><span>No-code 3D editor built for web — embed in seconds</span></div>
@@ -286,7 +291,7 @@
     </div>
 
     <div class="resource-group">
-      <h3>🎮 Games, Physics &amp; Viewers</h3>
+      <h3>Games, Physics &amp; Viewers</h3>
       <a class="resource-link" href="https://rapier.rs/" target="_blank" rel="noopener">
         <span class="resource-icon">⚡</span>
         <div class="resource-text"><strong>Rapier.js</strong><span>Fast WASM physics engine — works great with @react-three/rapier</span></div>
@@ -302,7 +307,7 @@
     </div>
 
     <div class="resource-group">
-      <h3>🔧 Optimization Tools</h3>
+      <h3>Optimization Tools</h3>
       <a class="resource-link" href="https://gltf.report/" target="_blank" rel="noopener">
         <span class="resource-icon">🔍</span>
         <div class="resource-text"><strong>gltf.report</strong><span>Analyze and optimize GLTF files in the browser</span></div>
@@ -372,9 +377,9 @@ const MODULE_TYPES  = [
   'advanced','advanced','review','project'
 ];
 const WEEK_NAMES    = [
-  '🧱 Week 1: 3D Foundations + AI Toolkit',
-  '⚡ Week 2: AI-Powered 3D for Web & Apps',
-  '🎮 Week 3: Games, Shaders & Final Project'
+  'Week 1: 3D Foundations + AI Toolkit',
+  'Week 2: AI-Powered 3D for Web & Apps',
+  'Week 3: Games, Shaders & Final Project'
 ];
 const WEEK_RANGES   = [[0,6],[7,13],[14,20]];
 const DIAGRAM_FILES = [
