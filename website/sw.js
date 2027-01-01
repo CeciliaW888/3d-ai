@@ -1,4 +1,4 @@
-const CACHE_NAME = '3d-ai-v3';
+const CACHE_NAME = '3d-ai-v4';
 const OFFLINE_URL = './offline.html';
 
 const PRECACHE_ASSETS = [
