@@ -1,6 +1,14 @@
-# 3D AI for the Web
+<p align="center">
+  <a href="https://ceciliaw888.github.io/3d-ai/"><img src="assets/readme/header.webp" width="100%" alt="3D AI for the Web: the course home page"></a>
+</p>
 
 > Build AI-powered 3D experiences for websites, web apps, and games — in 21 days.
+
+### **[Open the course →](https://ceciliaw888.github.io/3d-ai/)**
+
+```text
+https://ceciliaw888.github.io/3d-ai/
+```
 
 **21 days · 30 min/day · English · Beginner-friendly**
 
@@ -12,8 +20,6 @@ This course teaches you 3D — and how to use AI to accelerate every step of the
 If you completed [`threejs-learning`](https://github.com/CeciliaW888/threejs-learning), the Week 1 Three.js foundations (Days 1-4) will feel familiar.
 You can skim those days for the new AI-tool angles (Meshy, Tripo3D) and jump to Day 5 (React Three Fiber) where new territory begins.
 This course is broader — it adds R3F, Spline, AI generation tools, game development with Rapier.js, and a Blender-to-web pipeline that the portfolio course doesn't cover.
-
----
 
 ## What you'll learn
 
